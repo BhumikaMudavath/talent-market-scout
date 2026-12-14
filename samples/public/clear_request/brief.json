@@ -1,0 +1,157 @@
+{
+  "summary": "The search retrieved 35 relevant unique postings for data analyst in bangalore. Findings describe the retrieved sample, not the entire labor market; candidate supply is unmeasured.",
+  "insights": [
+    {
+      "finding": "35 relevant unique postings in the retrieved sample; this is not a market-wide vacancy census.",
+      "confidence": "High",
+      "posting_count": 35
+    },
+    {
+      "finding": "14 of 35 postings with valid dates were posted within the past 7 days.",
+      "confidence": "High",
+      "posting_count": 35
+    },
+    {
+      "finding": "Top employers: Eurofins GSC IT DC (3), Smiths Detection (2), Target (2), Cisco (2), Euromonitor (2)",
+      "confidence": "High",
+      "posting_count": 35
+    },
+    {
+      "finding": "Top explicitly mentioned skills: Business Intelligence (8/35), SQL (4/35), Artificial Intelligence (4/35), Data Analytics (3/35), Power BI (2/35), Python (2/35), DAX (1/35), Power Query (1/35)",
+      "confidence": "Medium",
+      "posting_count": 16
+    },
+    {
+      "finding": "4/35 postings (11.4%) contain usable non-predicted salary data.",
+      "confidence": "Low",
+      "posting_count": 4
+    },
+    {
+      "finding": "Annual INR salary midpoint median 1,525,000.00; middle 50% 1,237,500.00–1,687,500.00.",
+      "confidence": "Low",
+      "posting_count": 4
+    }
+  ],
+  "recommendations": {
+    "job_title": "data analyst",
+    "salary_band": {
+      "currency": "INR",
+      "period": "annual",
+      "low": 1237500.0,
+      "median": 1525000.0,
+      "high": 1687500.0,
+      "posting_count": 4
+    },
+    "top_skills": [
+      "Business Intelligence",
+      "SQL",
+      "Artificial Intelligence",
+      "Data Analytics",
+      "Power BI"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Provisional neutral classification: postings alone cannot establish candidate supply or hiring difficulty.",
+  "run_notes": {
+    "source": "The Adzuna API (https://www.adzuna.co.uk/)",
+    "generated_at": "2026-12-14T07:54:54.466978+00:00",
+    "request": "data analyst,bangalore",
+    "intake": {
+      "role": "data analyst",
+      "location": "bangalore",
+      "country": "in",
+      "seniority": "",
+      "work_mode": "",
+      "currency": "INR",
+      "questions": [],
+      "assumptions": []
+    },
+    "questions_and_answers": [],
+    "postings_retrieved_unique": 80,
+    "postings_analysed": 35,
+    "search_plan": {
+      "titles": [
+        "data analyst",
+        "Data Analyst",
+        "Business Data Analyst",
+        "Junior Data Analyst"
+      ],
+      "location": "bangalore",
+      "days": 30,
+      "target": 80
+    },
+    "search_log": [
+      {
+        "attempt": 1,
+        "arguments": {
+          "country": "in",
+          "titles": [
+            "data analyst",
+            "Data Analyst",
+            "Business Data Analyst",
+            "Junior Data Analyst"
+          ],
+          "location": "bangalore",
+          "days": 30,
+          "target": 80
+        },
+        "returned": 80,
+        "unique_total": 80,
+        "api_requests": 3,
+        "execution_mode": "model_tool_call",
+        "tool_call_audit": [
+          {
+            "choice": "any",
+            "status": "validated",
+            "tool": "search_jobs",
+            "call_id": "call_14016888169803970125"
+          }
+        ]
+      }
+    ],
+    "retries": 0,
+    "warnings": [],
+    "assumptions": [
+      "Search plan approved or edited by user; original geography preserved.",
+      "Provider annual local-currency fields; estimated/unknown salaries excluded.",
+      "No FX conversion or inference of candidate supply; outlook is a conservative demand-pressure heuristic, not a supply estimate.",
+      "Counts are bounded by retrieval coverage; job descriptions may be truncated.",
+      "Confidence: High >=30 supporting postings and >=50% coverage; Medium >=10; otherwise Low; any run error lowers confidence."
+    ],
+    "analysis_metrics": {
+      "batches_dispatched": 7,
+      "batches_completed": 7,
+      "postings_classified": 80,
+      "usable_salaries": 4,
+      "dated_postings": 35,
+      "recent_postings": 14,
+      "skills": {
+        "Business Intelligence": 8,
+        "SQL": 4,
+        "Artificial Intelligence": 4,
+        "Data Analytics": 3,
+        "Power BI": 2,
+        "Python": 2,
+        "DAX": 1,
+        "Power Query": 1,
+        "PySpark": 1,
+        "SAS": 1,
+        "PL/SQL": 1,
+        "SAP": 1
+      },
+      "employers": {
+        "Eurofins GSC IT DC": 3,
+        "Smiths Detection": 2,
+        "Target": 2,
+        "Cisco": 2,
+        "Euromonitor": 2,
+        "India’s first online school": 1,
+        "ascendion": 1,
+        "Gururo": 1,
+        "IBM": 1,
+        "Kyndryl": 1
+      }
+    }
+  },
+  "publication_note": "Public research summary. Individual job posting evidence omitted."
+}

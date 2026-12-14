@@ -1,0 +1,168 @@
+{
+  "summary": "The search retrieved 77 relevant unique postings for Software Engineer in Austin, Texas. Findings describe the retrieved sample, not the entire labor market; candidate supply is unmeasured.",
+  "insights": [
+    {
+      "finding": "77 relevant unique postings in the retrieved sample; this is not a market-wide vacancy census.",
+      "confidence": "High",
+      "posting_count": 77
+    },
+    {
+      "finding": "45 of 77 postings with valid dates were posted within the past 7 days.",
+      "confidence": "High",
+      "posting_count": 77
+    },
+    {
+      "finding": "Top employers: Elastic (12), Oracle (11), Oracle Corporation (6), Procore (3), IBM (2)",
+      "confidence": "High",
+      "posting_count": 77
+    },
+    {
+      "finding": "Top explicitly mentioned skills: Artificial Intelligence (24/77), API (7/77), C++ (6/77), Communication (5/77), Python (5/77), Linux (4/77), Java (4/77), C/C++ (3/77)",
+      "confidence": "High",
+      "posting_count": 46
+    },
+    {
+      "finding": "9/77 postings (11.7%) contain usable non-predicted salary data.",
+      "confidence": "Low",
+      "posting_count": 9
+    },
+    {
+      "finding": "Annual USD salary midpoint median 150,000.00; middle 50% 135,000.00–188,000.00.",
+      "confidence": "Low",
+      "posting_count": 9
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "annual",
+      "low": 135000.0,
+      "median": 150000.0,
+      "high": 188000.0,
+      "posting_count": 9
+    },
+    "top_skills": [
+      "Artificial Intelligence",
+      "API",
+      "C++",
+      "Communication",
+      "Python"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Many sampled competing employers; candidate supply is not measured.",
+  "run_notes": {
+    "source": "The Adzuna API (https://www.adzuna.co.uk/)",
+    "generated_at": "2026-12-14T07:59:09.387550+00:00",
+    "request": "Engineer, Texas",
+    "intake": {
+      "role": "Software Engineer",
+      "location": "Austin, Texas",
+      "country": "us",
+      "seniority": "",
+      "work_mode": "",
+      "currency": "USD",
+      "questions": [],
+      "assumptions": [
+        "Assumed country is US based on Texas",
+        "Assumed currency is USD based on US location"
+      ]
+    },
+    "questions_and_answers": [
+      {
+        "questions": [
+          "What engineering discipline are you hiring for (e.g., Software, Mechanical, Civil)?",
+          "What specific city or region in Texas is the position located?"
+        ],
+        "answer": "What engineering discipline are you hiring for (e.g., Software, Mechanical, Civil)?: Software Engineering\nWhat specific city or region in Texas is the position located?: Austin, Texas"
+      }
+    ],
+    "postings_retrieved_unique": 80,
+    "postings_analysed": 77,
+    "search_plan": {
+      "titles": [
+        "Software Engineer",
+        "Software Developer",
+        "SWE"
+      ],
+      "location": "Austin, Texas",
+      "days": 30,
+      "target": 80
+    },
+    "search_log": [
+      {
+        "attempt": 1,
+        "arguments": {
+          "country": "us",
+          "titles": [
+            "Software Engineer",
+            "Software Developer",
+            "SWE"
+          ],
+          "location": "Austin, Texas",
+          "days": 30,
+          "target": 80
+        },
+        "returned": 80,
+        "unique_total": 80,
+        "api_requests": 2,
+        "execution_mode": "model_tool_call",
+        "tool_call_audit": [
+          {
+            "choice": "any",
+            "status": "validated",
+            "tool": "search_jobs",
+            "call_id": "call_17317542671192878406"
+          }
+        ]
+      }
+    ],
+    "retries": 0,
+    "warnings": [],
+    "assumptions": [
+      "Assumed country is US based on Texas",
+      "Assumed currency is USD based on US location",
+      "Search plan approved or edited by user; original geography preserved.",
+      "Provider annual local-currency fields; estimated/unknown salaries excluded.",
+      "No FX conversion or inference of candidate supply; outlook is a conservative demand-pressure heuristic, not a supply estimate.",
+      "Counts are bounded by retrieval coverage; job descriptions may be truncated.",
+      "Confidence: High >=30 supporting postings and >=50% coverage; Medium >=10; otherwise Low; any run error lowers confidence."
+    ],
+    "analysis_metrics": {
+      "batches_dispatched": 7,
+      "batches_completed": 7,
+      "postings_classified": 80,
+      "usable_salaries": 9,
+      "dated_postings": 77,
+      "recent_postings": 45,
+      "skills": {
+        "Artificial Intelligence": 24,
+        "API": 7,
+        "C++": 6,
+        "Communication": 5,
+        "Python": 5,
+        "Linux": 4,
+        "Java": 4,
+        "C/C++": 3,
+        "TypeScript": 2,
+        "Machine Learning": 2,
+        "Lucene": 2,
+        "Google Cloud Platform": 2
+      },
+      "employers": {
+        "Elastic": 12,
+        "Oracle": 11,
+        "Oracle Corporation": 6,
+        "Procore": 3,
+        "IBM": 2,
+        "Jobot": 2,
+        "Housecall Pro": 2,
+        "dbt Labs": 2,
+        "Charles Schwab": 2,
+        "Apex Systems": 2
+      }
+    }
+  },
+  "publication_note": "Public research summary. Individual job posting evidence omitted."
+}
